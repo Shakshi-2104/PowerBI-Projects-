@@ -29,5 +29,3 @@ Source: Kaggle — Healthcare Dataset by prasad22
 Rows: 55,500+
 Columns: 13 (after cleaning)
 
-## Screenshots
-(Add your dashboard screenshots here)
